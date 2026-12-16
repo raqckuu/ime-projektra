@@ -1,0 +1,195 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #171717;
+    line-height: 1.6;
+}
+
+header, footer {
+    background: #111;
+    color: white;
+    padding: 18px 8%;
+}
+
+.navbar, nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    font-size: 13px;
+    transition: .25s;
+}
+
+nav a:hover, nav a.aktivna {
+    background: white;
+    color: #111;
+}
+
+.hero {
+    min-height: 470px;
+    background: linear-gradient(#0009, #0009), url("../img/berberaj_pozadina.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 82px);
+    letter-spacing: 8px;
+}
+
+.hero p {
+    letter-spacing: 4px;
+}
+
+.dugme {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    transition: .25s;
+}
+
+.dugme:hover {
+    background: transparent;
+    color: white;
+}
+
+.sekcija {
+    padding: 60px 8%;
+}
+
+.naslov-sekcije, .uvod {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.lokacije {
+    display: grid;
+}
+
+.kartica {
+    background: white;
+    transition: .25s;
+}
+
+.kartica:hover {
+    transform: translateY(-5px);
+}
+
+.kartica img, .detalji img {
+    width: 500px;
+    height: 500px;
+    border-radius: 10%;
+    
+}
+
+.kartica-sadrzaj, form, .podaci {
+    padding: 22px;
+    background: white;
+}
+
+.kartica a, .kontakt-info a {
+    color: #111;
+}
+
+.stranica-naslov {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.detalji, .kontakt-raspored {
+    display: grid;
+    align-items: center;
+}
+
+.podaci {
+    border-left: 4px solid #111;
+    margin-top: 20px;
+}
+
+.kontakt {
+    background: #e7e7e7;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #aaa;
+}
+
+form button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #111;
+    color: white;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: white;
+    color: #111;
+}
+
+footer {
+    text-align: center;
+}
+
+@media (max-width: 850px) {
+    .lokacije, .detalji, .kontakt-raspored {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .lokacije, .detalji, .kontakt-raspored {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar, nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+}

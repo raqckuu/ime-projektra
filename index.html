@@ -1,0 +1,105 @@
+    <!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna | BERBERAJ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="navbar">
+        <a class="logo" href="index.html">BERBERAJ<span>NOVI SAD</span></a>
+        <nav>
+            <a class="aktivna" href="index.html">POČETNA</a>
+            <a class="" href="avenija.html">AVENIJA</a>
+            <a class="" href="centar.html">CENTAR</a>
+            <a class="" href="spens.html">SPENS</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-sadrzaj">
+            <p>MUŠKI FRIZERSKI SALON · NOVI SAD</p>
+            <h1>BERBERAJ</h1>
+            <h2>Kod čopora.</h2>
+            <a class="dugme" href="#lokacije">POGLEDAJ LOKACIJE</a>
+        </div>
+    </section>
+
+    <section class="sekcija">
+        <div class="naslov-sekcije">
+            <h2>Dobro došli u Berberaj</h2>
+            <p>Mesto za dobru frizuru i dobru atmosferu.</p>
+        </div>
+        <p class="uvod">BERBERAJ je muški frizerski salon u Novom Sadu. Posetite jednu od tri lokacije i izaberite termin koji vam najviše odgovara. Na ovom sajtu možete pronaći osnovne informacije o salonima, adresama i kontaktu.</p>
+    </section>
+
+    <section class="sekcija" id="lokacije">
+        <div class="naslov-sekcije">
+            <h2>Naše lokacije</h2>
+            <p>Tri salona. Jedan BERBERAJ.</p>
+        </div>
+        <div class="lokacije">
+            <article class="kartica">
+                <img src="img/slika1.jpg" alt="">
+                <div class="kartica-sadrzaj">
+                    <h3>AVENIJA</h3>
+                    <p>Bulevar Evrope 2a, Novi Sad</p>
+                    <a href="avenija.html">Pogledaj salon</a>
+                </div>
+            </article>
+            <article class="kartica">
+                <img src="img/slika2.jpg" alt="">
+                <div class="kartica-sadrzaj">
+                    <h3>CENTAR</h3>
+                    <p>Mite Ružića 2, Novi Sad</p>
+                    <a href="centar.html">Pogledaj salon</a>
+                </div>
+            </article>
+            <article class="kartica">
+                <img src="img/slika3.jpg" alt="">
+                <div class="kartica-sadrzaj">
+                    <h3>SPENS</h3>
+                    <p>Sutjeska 2, Novi Sad</p>
+                    <a href="spens.html">Pogledaj salon</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="sekcija kontakt" id="kontakt">
+        <div class="naslov-sekcije">
+            <h2>Kontakt</h2>
+            <p>Za informacije i zakazivanje termina.</p>
+        </div>
+        <div class="kontakt-raspored">
+            <div class="kontakt-info">
+                <h3>BERBERAJ Novi Sad</h3>
+                <p>Avenija: Bulevar Evrope 2a · 063 710 1778</p>
+                <p>Centar: Mite Ružića 2 · 021 426 482</p>
+                <p>SPENS:utjeska 2 · 063 713 1508</p>
+                <p>Email: <a href="mailto:berberaj@gmail.com">berberaj@gmail.com</a></p>
+                <p>Radno vreme: ponedeljak–petak 09–20h, subota 09–16h. Nedeljom zatvoreno.</p>
+            </div>
+            <form action="mailto:berberaj@gmail.com" method="post" enctype="text/plain">
+                <h3>Pošaljite poruku</h3>
+                <label for="ime">Ime i prezime</label>
+                <input type="text" id="ime" name="Ime i prezime" required>
+                <label for="email">Email adresa</label>
+                <input type="email" id="email" name="Email" required>
+                <label for="poruka">Poruka</label>
+                <textarea id="poruka" name="Poruka" required></textarea>
+                <button type="submit">POŠALJI</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>BERBERAJ · Muški frizerski salon · Novi Sad</p>
+</footer>
+</body>
+</html>
